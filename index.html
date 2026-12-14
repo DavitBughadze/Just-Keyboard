@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Just Keyboard â€” premium mechanical, wireless and ergonomic keyboards.">
+  <title>Just Keyboard â€” Just type. Just feel it.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=display" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Just Keyboard home"><span class="brand-mark" aria-hidden="true">JK</span><span>Just Keyboard</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#features">Features</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="header-search" aria-label="Focus product search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" title="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+      <button class="icon-btn basket-trigger" aria-label="Open basket" title="Basket"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.5 10h-11z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg><span class="cart-count" aria-live="polite">0</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Premium keyboards, zero compromise</p>
+        <h1>Just type.<br><span>Just feel it.</span></h1>
+        <p class="hero-lede">Find the keyboard that disappears beneath your fingers and turns every keystroke into a moment.</p>
+        <div class="hero-actions"><a class="btn primary" href="#shop">Shop Now</a><button class="btn secondary" id="typing-focus">Take the Typing Test</button></div>
+        <div class="hero-stats"><span><strong>24+</strong> real models</span><span><strong>4.8</strong> average rating</span><span><strong>100%</strong> keyboard obsessed</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="keyboard-stage" aria-label="Animated RGB keyboard illustration">
+          <div class="keyboard-top"><span></span><span></span><span></span></div>
+          <div id="hero-keyboard" class="keyboard-grid"></div>
+        </div>
+        <div class="typing-widget">
+          <div class="typing-heading"><span>Live typing test</span><span id="wpm">0 WPM</span></div>
+          <label for="typing-input">Type anything here</label>
+          <input id="typing-input" autocomplete="off" spellcheck="false" placeholder="Start typingâ€¦">
+          <p id="typing-message" aria-live="polite">Your keys light up as you type.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading reveal"><div><p class="eyebrow">The collection</p><h2>Find your perfect keyboard</h2></div><p>Real models. Honest specs. Every switch style.</p></div>
+      <div class="shop-shell">
+        <aside class="filters reveal" aria-label="Product filters">
+          <div class="filter-top"><h3>Filters</h3><button class="text-btn" id="clear-filters">Clear filters</button></div>
+          <label>Search<input id="search" type="search" placeholder="Search keyboardsâ€¦"></label>
+          <label>Category<select id="filter-category"><option value="">All categories</option><option>Gaming</option><option>Enthusiast</option><option>Office</option><option>Ergonomic</option></select></label>
+          <label>Layout<select id="filter-layout"><option value="">All layouts</option><option>Full-size</option><option>TKL</option><option>75%</option><option>65%</option><option>60%</option><option>40%</option></select></label>
+          <label>Switch<select id="filter-switch"><option value="">All switches</option><option>Linear</option><option>Tactile</option><option>Clicky</option><option>Optical</option><option>Membrane</option><option>Low-profile</option></select></label>
+          <label>Connection<select id="filter-connection"><option value="">All connections</option><option>Wired</option><option>Bluetooth</option><option>2.4GHz</option><option>Tri-mode</option></select></label>
+          <label>Brand<select id="filter-brand"><option value="">All brands</option></select></label>
+          <label>Maximum price <output id="price-output">$500</output><input id="filter-price" type="range" min="50" max="500" value="500" step="10"></label>
+        </aside>
+        <div class="catalog">
+          <div class="catalog-tools reveal"><p id="result-count" aria-live="polite"></p><label>Sort<select id="sort"><option value="newest">Newest</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option><option value="name">Name Aâ€“Z</option></select></label><span class="wishlist-count" id="wishlist-count">â™¡ 0 saved</span></div>
+          <div id="product-grid" class="product-grid"></div>
+          <div id="no-results" class="empty-state" hidden><strong>No keyboards found</strong><p>Try clearing a filter or searching a broader term.</p><button class="btn secondary" id="no-results-clear">Clear filters</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-heading reveal"><div><p class="eyebrow">Why Just Keyboard</p><h2>Three switches. Three feelings.</h2></div><p>Tap a switch to hear the difference in words.</p></div>
+      <div class="switch-tabs reveal" role="tablist" aria-label="Switch comparison">
+        <button class="switch-tab active" role="tab" aria-selected="true" data-switch="Linear">Linear</button><button class="switch-tab" role="tab" aria-selected="false" data-switch="Tactile">Tactile</button><button class="switch-tab" role="tab" aria-selected="false" data-switch="Clicky">Clicky</button>
+      </div>
+      <div class="switch-card reveal" id="switch-card"></div>
+      <div class="benefit-grid reveal">
+        <article><span>01</span><h3>Curated, not crowded</h3><p>Every model earns its place with real-world specs and clear recommendations.</p></article>
+        <article><span>02</span><h3>Built for your rhythm</h3><p>Gaming, work, travel or ergonomics â€” choose the feel that fits your day.</p></article>
+        <article><span>03</span><h3>Support that types back</h3><p>Simple, human help before and after your keyboard arrives.</p></article>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading reveal"><div><p class="eyebrow">Typed with love</p><h2>What our community says</h2></div></div>
+      <div class="testimonial-wrap reveal">
+        <button class="slider-btn" id="review-prev" aria-label="Previous review">â†</button>
+        <article class="testimonial" id="testimonial" aria-live="polite"></article>
+        <button class="slider-btn" id="review-next" aria-label="Next review">â†’</button>
+      </div>
+      <div class="dots" id="review-dots" aria-label="Choose testimonial"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="newsletter reveal"><p class="eyebrow">The keystroke</p><h2>Fresh drops. No spam.</h2><p>Get product releases, switch guides and members-only offers.</p><form id="newsletter-form" novalidate><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" required placeholder="you@example.com"><button class="btn primary" type="submit">Join the list</button><p class="form-message" aria-live="polite"></p></form></div>
+      <div class="contact-card reveal"><p class="eyebrow">Need a hand?</p><h2>Letâ€™s find your fit.</h2><form id="contact-form" novalidate><label>Name<input name="name" required minlength="2"></label><label>Email<input name="email" type="email" required></label><label>Message<textarea name="message" required minlength="10"></textarea></label><button class="btn secondary" type="submit">Send message</button><p class="form-message" aria-live="polite"></p></form></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">JK</span><span>Just Keyboard</span></a><div><a href="#shop">Shop</a><a href="#features">Features</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div><p>Â© <span id="year"></span> Just Keyboard. Built for better keystrokes.</p></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="basket-drawer" id="basket-drawer" aria-label="Shopping basket" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">Your basket</p><h2>Keyboard haul</h2></div><button class="icon-btn" id="close-basket" aria-label="Close basket">Ã—</button></div>
+    <div id="basket-items" class="basket-items"></div>
+    <div class="basket-footer">
+      <div class="shipping-progress"><div><span>Free shipping progress</span><strong id="shipping-label"></strong></div><div class="progress-track"><span id="shipping-bar"></span></div></div>
+      <form id="promo-form" novalidate><label for="promo-code">Promo code</label><div><input id="promo-code" placeholder="Try JUST10"><button class="btn secondary" type="submit">Apply</button></div><p id="promo-message" aria-live="polite"></p></form>
+      <div class="totals"><p><span>Subtotal</span><strong id="subtotal">$0.00</strong></p><p><span>Tax</span><strong id="tax">$0.00</strong></p><p><span>Shipping</span><strong id="shipping">$0.00</strong></p><p class="discount-row" id="discount-row" hidden><span>Discount</span><strong id="discount">-$0.00</strong></p><p class="grand-total"><span>Total</span><strong id="total">$0.00</strong></p></div>
+      <div class="drawer-actions"><button class="btn primary" id="checkout-button">Checkout</button><button class="text-btn" id="clear-basket">Clear basket</button></div>
+    </div>
+  </aside>
+
+  <dialog id="quick-view" class="modal"><button class="modal-close" aria-label="Close quick view">Ã—</button><div id="quick-view-content"></div></dialog>
+  <dialog id="checkout-modal" class="modal checkout-modal"><button class="modal-close" aria-label="Close checkout">Ã—</button><div id="checkout-content"></div></dialog>
+  <div class="toast-container" id="toasts" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
